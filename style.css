@@ -128,3 +128,212 @@ article > section { margin-bottom: 42px; }
     header h1 { font-size: 1.6rem; }
     .theme-title { font-size: 1.35rem; }
 }
+
+/* Call for Sponsorships */
+.challenge-card {
+    padding: 22px 24px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fafafa;
+}
+
+.challenge-copy {
+    max-width: 850px;
+}
+
+.challenge-question {
+    margin: 0 0 15px;
+    color: #333;
+    font-size: 1.5rem;
+    line-height: 1.3;
+}
+
+.challenge-copy p {
+    margin-bottom: 0;
+}
+
+.challenge-track-tag {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #007bff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.challenge-group-label {
+    margin: 20px 0 0;
+    color: #777;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.challenge-group-label + .challenge-metrics {
+    margin-top: 12px;
+}
+
+.challenge-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 14px 24px 24px;
+}
+
+.challenge-metric {
+    position: relative;
+    padding: 16px;
+    border: 1px solid #e1e5e9;
+    border-radius: 4px;
+    background: #fafafa;
+}
+
+.challenge-metric h4 {
+    margin: 0 0 5px;
+    color: #333;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.challenge-metric p {
+    margin: 0;
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.45;
+}
+
+.challenge-footer {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin: 20px 24px 0;
+    padding: 18px;
+    border: 1px solid #cfe0f5;
+    border-radius: 4px;
+    background: #f5f9ff;
+}
+
+.challenge-footer p {
+    flex: 1;
+    margin: 0;
+    color: #555;
+    font-size: 0.93rem;
+}
+
+.challenge-button {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 9px;
+    color: #007bff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.challenge-button:hover,
+.challenge-button:focus {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.challenge-contribute-title {
+    margin: 0 0 7px;
+    color: #333;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.prospectus-embed {
+    margin-top: 22px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.prospectus-embed object {
+    display: block;
+    width: 100%;
+    height: 85vh;
+    min-height: 520px;
+    border: 0;
+}
+
+.prospectus-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+    padding: 12px 16px;
+    border-top: 1px solid #ddd;
+    background: #fafafa;
+}
+
+.prospectus-actions > span {
+    flex: 1;
+    color: #777;
+    font-size: 0.82rem;
+    letter-spacing: 0.02em;
+}
+
+.prospectus-actions .challenge-button {
+    font-size: 0.9rem;
+}
+
+.prospectus-fallback {
+    margin: 0;
+    padding: 40px 20px;
+    color: #555;
+    font-size: 0.93rem;
+    text-align: center;
+}
+
+.prospectus-mobile-cta {
+    display: none;
+    margin-top: 22px;
+    padding: 16px 18px;
+    border: 1px solid #cfe0f5;
+    border-radius: 4px;
+    background: #f5f9ff;
+}
+
+.prospectus-mobile-cta p {
+    margin: 0;
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.45;
+}
+
+.prospectus-mobile-cta .challenge-contribute-cta {
+    margin-top: 10px;
+}
+
+@media (max-width: 767px) {
+    .challenge-card {
+        padding: 16px;
+    }
+
+    .challenge-metrics {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .challenge-metrics,
+    .challenge-footer {
+        margin-inline: 0;
+    }
+
+    .challenge-footer {
+        overflow-wrap: anywhere;
+    }
+
+    .prospectus-embed {
+        display: none;
+    }
+
+    .prospectus-mobile-cta {
+        display: block;
+    }
+}
